@@ -22,7 +22,7 @@ A free, open-source WhatsApp bot: group games, football live scores across 8 lea
 
 ## 🧰 Stack
 
-JavaScript · TypeScript · Bun · Node.js · Next.js · React · PostgreSQL · MongoDB · Python · ffmpeg
+JavaScript · TypeScript · Bun · Node.js · Next.js · React · PostgreSQL · MongoDB · Python · ffmpeg · Web3 · Ethereum · MetaMask
 
 ## 📬 Find me
 
